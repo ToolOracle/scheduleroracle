@@ -1,5 +1,7 @@
 # SchedulerOracle
 
+> **Status (2026-12-10): on hold.** The tools of this server currently answer `tool_unavailable` (only the health check responds); they are not available for use and are not sold. The endpoint below is kept for reference. Current tool classes (FREE / PAID / HOLD): https://tooloracle.io/.well-known/x402.json (`routes[].commercial_class`). MemoryOracle, referenced below, is retired.
+
 **The motor. MemoryOracle is the brain — SchedulerOracle makes it act.**
 
 Persistent autonomous task scheduler for AI agents. Schedule once, run forever. Cron, interval, or one-time. Results auto-stored in MemoryOracle. Optional Decision Preflight gate.
@@ -24,7 +26,7 @@ Agent: "Check RLUSD MiCA status every day at 9am"
 
 ## Tools
 
-| Tool | Units | Price | What it does |
+| Tool | Units (retired v1) | Price (retired v1, not sold) | What it does |
 |------|-------|-------|-------------|
 | `schedule_task` | 8 | $0.08 | Create cron, interval, or one-time task |
 | `run_now` | 12 | $0.12 | Execute immediately, regardless of schedule |
@@ -91,7 +93,7 @@ Next session: agent remembers everything
 }
 ```
 
-## x402 Pay-per-call
+## x402 Pay-per-call (retired v1, not sold)
 
 ```
 POST https://tooloracle.io/x402/scheduler/mcp/
@@ -121,7 +123,7 @@ SchedulerOracle completes the autonomous agent stack:
 - **Decision Preflight** — compliance gate (the filter)
 - **Trust Layer** — evidence verification (the proof)
 
-Together: [ToolOracle](https://tooloracle.io) — 50+ MCP servers, 530+ tools.
+Together: [ToolOracle](https://tooloracle.io).
 
 
 ## Read More
